@@ -1,0 +1,52 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Model weights (large files — use Git LFS or host elsewhere)
+*.h5
+*.keras
+*.pb
+*.ckpt
+*.index
+variables/
+Model/vgg_model/
+Model/resnet_model/
+finetuning/finetuning_results/models/*.keras
+finetuning/finetuning_results/models/*.h5
+
+# Data (optional: ignore if too large; remove if you want to track samples)
+# Updated_categories/
+# Testing samples/
+
+# Results / logs (optional: uncomment to ignore generated outputs)
+# final_result/
+# finetuning/finetuning_results/*.csv
+# results_comparision/
+
+# Misc
+*.log
+*.tmp
+.cache/
